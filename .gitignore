@@ -1,0 +1,27 @@
+# MATLAB and Octave
+*.asv
+*.m~
+*.mat
+octave-workspace
+
+# Java output
+*.class
+
+# Python output
+__pycache__/
+*.py[cod]
+
+# LaTeX output
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.pdf
+*.synctex.gz
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*~
